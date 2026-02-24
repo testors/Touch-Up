@@ -318,6 +318,7 @@
             }
 
             [self performMouseEventForGesture:TUCCursorGestureTapSecondFinger];
+            self.cursorTouchQualifiedForTap = NO;
             return YES;
         }
     }
